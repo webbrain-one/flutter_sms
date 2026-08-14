@@ -1,3 +1,5 @@
+
+
 ![xxhdpi](https://user-images.githubusercontent.com/37498811/41118114-d9cad440-6ab0-11e8-9254-68d6aac245be.png)
 
 # [UNMAINTAINED] This project is unmaintained
@@ -51,7 +53,7 @@ List<SmsMessage> messages = await query.getAllSms;
 ``` 
 
 **Note**: _the use of `await` keyword means that `getAllSms` is resolved asynchronously
-and a Future is retorned._
+and a Future is returned._
 
 ## Filtering SMS messages
 
