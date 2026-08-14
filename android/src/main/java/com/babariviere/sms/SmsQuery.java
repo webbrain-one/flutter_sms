@@ -173,6 +173,16 @@ class SmsQuery implements MethodCallHandler {
       case "getDraft":
         request = SmsQueryRequest.Draft;
         break;
+      case "deleteSms":
+        if (call.hasArgument("id")) {
+          int id = call.argument("id");
+          int rows = registrar.context().getContentResolver().delete(
+              Uri.parse("content://sms/" + id), null, null);
+          result.success(rows > 0);
+        } else {
+          result.error("#03", "missing argument 'id'", null);
+        }
+        return;
       default:
         result.notImplemented();
         return;
